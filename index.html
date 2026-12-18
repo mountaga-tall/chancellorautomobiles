@@ -7,13 +7,26 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("chancellor-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
-<meta name="description" content="Chancellor Automobile : deux espaces dédiés à la vente de véhicules et à la recherche de pièces détachées compatibles.">
-<meta name="robots" content="index,follow">
+<meta name="description" content="Chancellor Automobile accompagne vos projets automobiles : recherche et vente de véhicules, pièces détachées, approvisionnement et logistique internationale. Contact direct sur WhatsApp.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Chancellor Automobile | Vente de véhicules & pièces détachées">
-<meta property="og:description" content="Chancellor Automobile : deux espaces dédiés à la vente de véhicules et à la recherche de pièces détachées compatibles.">
-<meta property="og:image" content="assets/chancellor-banner.png">
-<title>Chancellor Automobile | Vente de véhicules & pièces détachées</title>
+<meta property="og:site_name" content="Chancellor Automobile">
+<meta property="og:url" content="https://chancellorauto.ci/">
+<meta property="og:title" content="Chancellor Automobile | Véhicules, pièces auto &amp; import-export">
+<meta property="og:description" content="Chancellor Automobile accompagne vos projets automobiles : recherche et vente de véhicules, pièces détachées, approvisionnement et logistique internationale. Contact direct sur WhatsApp.">
+<meta property="og:image" content="https://chancellorauto.ci/assets/chancellor-banner-premium.svg">
+<meta property="og:image:alt" content="Chancellor Automobile — showroom automobile premium">
+<meta property="og:locale" content="fr_CI">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chancellor Automobile | Véhicules, pièces auto &amp; import-export">
+<meta name="twitter:description" content="Chancellor Automobile accompagne vos projets automobiles : recherche et vente de véhicules, pièces détachées, approvisionnement et logistique internationale. Contact direct sur WhatsApp.">
+<meta name="twitter:image" content="https://chancellorauto.ci/assets/chancellor-banner-premium.svg">
+<link rel="canonical" href="https://chancellorauto.ci/">
+<link rel="alternate" hreflang="fr" href="https://chancellorauto.ci/">
+<link rel="alternate" hreflang="en" href="https://chancellorauto.ci/en/">
+<link rel="alternate" hreflang="x-default" href="https://chancellorauto.ci/">
+<title>Chancellor Automobile | Véhicules, pièces auto &amp; import-export</title>
 <link rel="icon" href="assets/favicon-48.png" sizes="any">
 <link rel="icon" href="assets/favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192">
@@ -25,6 +38,7 @@
 <link rel="stylesheet" href="styles.css">
 <script src="catalogue-demo.js?v=21" defer></script>
 <script src="app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AutomotiveBusiness","@id":"https://chancellorauto.ci/#business","name":"Chancellor Automobile","url":"https://chancellorauto.ci/","logo":"https://chancellorauto.ci/assets/Logo%20automobile%20Chancellor%20mat%20premium.png","image":"https://chancellorauto.ci/assets/chancellor-banner-premium.svg","telephone":"+2250757608293","email":"chancellor.keitaaircargo@gmail.com","description":"Vehicle sourcing and sales, automotive parts sourcing, fitment checks and international logistics support.","areaServed":[{"@type":"Country","name":"Côte d'Ivoire"},{"@type":"Country","name":"United Arab Emirates"}],"availableLanguage":["French","English"],"sameAs":["https://www.facebook.com/ChancellorAutomobile"],"knowsAbout":["Vehicle sourcing and sales","Automotive spare parts","Vehicle compatibility checks","International vehicle shipping","Import and export coordination"]},{"@type":"WebSite","@id":"https://chancellorauto.ci/#website","url":"https://chancellorauto.ci/","name":"Chancellor Automobile","inLanguage":["fr","en"]},{"@type":"WebPage","@id":"https://chancellorauto.ci/#webpage","url":"https://chancellorauto.ci/","name":"Chancellor Automobile | Véhicules, pièces auto & import-export","description":"Chancellor Automobile accompagne vos projets automobiles : recherche et vente de véhicules, pièces détachées, approvisionnement et logistique internationale. Contact direct sur WhatsApp.","inLanguage":"fr","isPartOf":{"@id":"https://chancellorauto.ci/#website"}}]}</script>
 </head>
 <body data-page="home">
 <div class="site-loader" id="site-loader" role="status" aria-live="polite">
@@ -43,16 +57,33 @@
 <a href="./index.html" aria-current="page">Accueil</a>
 <a href="./vehicules.html" >Vente de véhicules</a>
 <a href="./pieces.html" >Pièces détachées</a>
+<a href="./index.html#international">International</a>
 <a href="#contact">Contact</a>
 <button class="install-button" id="install-app" type="button" hidden><span>↓</span> Installer l'application</button>
 </nav>
 </header>
 <main id="top">
-<section class="home-hero container">
-<div class="hero-banner"><img src="assets/chancellor-banner.png" alt="Chancellor Automobile — vente de voitures, pièces détachées, entretien et réparation" width="2048" height="768" fetchpriority="high"></div>
-<div class="home-intro"><div><span class="eyebrow">L'AUTOMOBILE, EN TOUTE CONFIANCE</span><h1>Deux univers.<br><em>Une même exigence.</em></h1><p>Retrouvez des espaces dédiés pour votre prochain véhicule et pour les pièces adaptées à votre automobile. Choisissez votre parcours.</p></div></div>
+<section class="home-hero home-hero-premium container" aria-labelledby="home-title">
+  <div class="hero-banner hero-banner-marketing">
+    <img class="hero-banner-background" src="assets/chancellor-banner-premium.svg" alt="" width="2048" height="768" fetchpriority="high" decoding="async">
+    <div class="hero-banner-shade" aria-hidden="true"></div>
+    <div class="hero-banner-content">
+      <div class="hero-brand-plate"><img src="assets/Logo%20automobile%20Chancellor%20mat%20premium.png" alt="Logo officiel Chancellor Automobile" width="640" height="640" decoding="async"></div>
+      <div class="hero-copy">
+        <span class="hero-kicker">VÉHICULES · PIÈCES AUTO · LOGISTIQUE INTERNATIONALE</span>
+        <h1 id="home-title">Votre projet automobile.<br><em>Notre expertise.</em></h1>
+        <p>Recherche et vente de véhicules, pièces détachées et accompagnement logistique à l’international. Présentez-nous votre besoin : nous vous aidons à avancer avec des informations claires et un contact direct.</p>
+        <div class="hero-actions">
+          <a class="action-button orange" href="./vehicules.html">Explorer les véhicules <span aria-hidden="true">↗</span></a>
+          <a class="action-button outline" href="./pieces.html">Trouver une pièce <span aria-hidden="true">↗</span></a>
+          <a class="hero-whatsapp-link" href="https://wa.me/2250757608293?text=Bonjour%20Chancellor%20Automobile%2C%20je%20souhaite%20%C3%AAtre%20accompagn%C3%A9%20dans%20mon%20projet%20automobile." target="_blank" rel="noopener noreferrer">Parler à un conseiller <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-assurances"><span>✓ Recherche personnalisée</span><span>✓ Aide à la compatibilité</span><span>✓ Contact WhatsApp direct</span></div>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="home-featured-vehicles" id="vehicules-a-la-une"><div class="container"><div class="showcase-heading"><div><span class="eyebrow">SÉLECTION CHANCELLOR</span><h2>Les véhicules <em>à la une.</em></h2><p>Découvrez les véhicules actuellement proposés. Consultez les photos, les caractéristiques et contactez-nous directement pour confirmer la disponibilité.</p></div><span class="demo-tag" id="home-vehicle-count">3 VÉHICULES</span></div><div class="home-featured-grid" id="home-featured-vehicle-grid" aria-live="polite"></div><div class="home-featured-footer"><p>Prix indicatifs hors transport. Disponibilité et conditions à confirmer auprès de notre équipe.</p><a class="action-button orange" href="./vehicules.html">Voir tous les véhicules ↗</a></div></div></section>
+<section class="home-featured-vehicles" id="vehicules-a-la-une"><div class="container"><div class="showcase-heading"><div><span class="eyebrow">SÉLECTION CHANCELLOR</span><h2>Les véhicules <em>à la une.</em></h2><p>Découvrez les véhicules actuellement proposés. Consultez les photos, les caractéristiques et contactez-nous directement pour confirmer la disponibilité.</p></div><span class="demo-tag" id="home-vehicle-count">3 VÉHICULES</span></div><div class="home-featured-grid" id="home-featured-vehicle-grid" aria-live="polite"></div><div class="home-featured-footer"><p>Prix indicatifs. Transport, frais d’importation éventuels et disponibilité à confirmer avec notre équipe avant toute décision.</p><a class="action-button orange" href="./vehicules.html">Voir tous les véhicules ↗</a></div></div></section>
 <section class="choice-section">
 <div class="container"><div class="section-heading"><span class="eyebrow">CHOISISSEZ VOTRE ESPACE</span><h2>Votre recherche commence <em>ici.</em></h2></div>
 <div class="choice-grid">
@@ -74,6 +105,23 @@
 <section class="home-values"><div class="container values-grid"><div><span>✦</span><strong>Un conseil personnalisé</strong><small>Une demande étudiée selon votre besoin.</small></div><div><span>⌕</span><strong>Une recherche ciblée</strong><small>Des critères clairs avant toute proposition.</small></div><div><span>✓</span><strong>Des informations confirmées</strong><small>Disponibilités et conditions validées avec vous.</small></div></div></section>
 
 <section class="home-discovery"><div class="container"><div class="showcase-heading"><div><span class="eyebrow">L'EXPÉRIENCE CHANCELLOR</span><h2>Tout pour votre <em>mobilité.</em></h2><p>Une navigation claire, des recherches ciblées et un accompagnement automobile.</p></div><span class="demo-tag">EXPLOREZ NOS UNIVERS</span></div><div class="home-glass-rail"><a class="home-rail-card" href="./vehicules.html"><small>VENTE AUTOMOBILE</small><strong>Votre prochain<br>véhicule commence ici.</strong><span>Explorer les familles <b>↗</b></span></a><a class="home-rail-card" href="./pieces.html"><small>PIÈCES DÉTACHÉES</small><strong>La bonne référence<br>pour votre automobile.</strong><span>Explorer les catégories <b>↗</b></span></a><a class="home-rail-card" href="./pieces.html#compatibilite"><small>COMPATIBILITÉ</small><strong>Une recherche précise.<br>Un choix mieux informé.</strong><span>Identifier mon véhicule <b>↗</b></span></a></div></div></section>
+<section class="international-services" id="international">
+  <div class="container">
+    <div class="showcase-heading"><div><span class="eyebrow">ACCOMPAGNEMENT INTERNATIONAL</span><h2>De l’approvisionnement à la <em>livraison.</em></h2><p>Des solutions de transport, de commerce et d’approvisionnement automobile coordonnées selon votre cargaison, vos délais et votre destination.</p></div><span class="demo-tag">ÉMIRATS ARABES UNIS · INTERNATIONAL</span></div>
+    <div class="service-grid">
+      <article class="service-card"><span class="service-icon">🚚</span><h3>Transport & logistique internationale</h3><p>Coordination du transport maritime, aérien et terrestre selon le coût, le délai et la nature de la cargaison.</p></article>
+      <article class="service-card"><span class="service-icon">🧾</span><h3>Formalités douanières & documents</h3><p>Accompagnement sur les déclarations douanières et les documents d’exportation applicables à chaque opération.</p></article>
+      <article class="service-card"><span class="service-icon">🤝</span><h3>Conseil en commerce international</h3><p>Appui à la structuration et à la sécurisation de vos projets d’achat, d’approvisionnement et d’échanges internationaux.</p></article>
+      <article class="service-card"><span class="service-icon">⚓</span><h3>Expédition de véhicules & marchandises</h3><p>Solutions adaptées : groupage, conteneur complet (FCL) et Ro-Ro, selon les caractéristiques de l’envoi.</p></article>
+      <article class="service-card"><span class="service-icon">🔄</span><h3>Suivi & traçabilité des expéditions</h3><p>Suivi de l’avancement des opérations et informations régulières sur l’acheminement de vos marchandises.</p></article>
+      <article class="service-card"><span class="service-icon">✈️</span><h3>Fret aérien express</h3><p>Coordination de solutions aériennes pour les envois urgents, avec suivi et attention portée aux délais.</p></article>
+      <article class="service-card"><span class="service-icon">💳</span><h3>Coordination des paiements fournisseurs</h3><p>Accompagnement dans la coordination des règlements fournisseurs et le suivi des transactions commerciales internationales.</p></article>
+      <article class="service-card"><span class="service-icon">🚗</span><h3>Importation & vente de véhicules</h3><p>Recherche et achat de véhicules et d’équipements, avec coordination logistique jusqu’à la destination convenue.</p></article>
+      <article class="service-card"><span class="service-icon">📦</span><h3>Solutions import-export</h3><p>Accompagnement de l’approvisionnement à l’expédition, de la commande jusqu’à la livraison finale.</p></article>
+    </div>
+    <div class="international-contact"><div><h3>Zones de coordination</h3><p>Abu Dhabi · Dubai · Sharjah<br>Émirats arabes unis</p></div><div><h3>Échangeons sur votre projet</h3><p><a href="tel:+2250757608293">+225 07 57 60 82 93</a><br><a href="https://wa.me/2250757608293" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><br><a href="mailto:chancellor.keitaaircargo@gmail.com">chancellor.keitaaircargo@gmail.com</a><br><a href="https://www.facebook.com/ChancellorAutomobile" target="_blank" rel="noopener noreferrer">Facebook · Chancellor Automobile ↗</a></p></div></div>
+  </div>
+</section>
 <section class="home-contact container"><div><span class="eyebrow">BESOIN D'ÊTRE ACCOMPAGNÉ ?</span><h2>Parlons de votre <em>projet auto.</em></h2><p>Choisissez l'espace adapté à votre demande et transmettez vos critères à Chancellor Automobile.</p></div><div class="contact-actions"><a class="action-button orange" href="./vehicules.html#demande-vehicule">Je cherche un véhicule ↗</a><a class="action-button outline" href="./pieces.html#demande-piece">Je cherche une pièce ↗</a></div></section>
 </main>
 <footer class="site-footer" id="contact">
@@ -101,5 +149,6 @@
   <p class="install-popover-foot">Gratuit · Accès direct depuis votre écran d'accueil</p>
 </aside>
 <div class="site-toast" id="site-toast" role="status" aria-live="polite"></div>
+<a class="whatsapp-float" href="https://wa.me/2250757608293?text=Bonjour%20Chancellor%20Automobile%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services." target="_blank" rel="noopener noreferrer" aria-label="Écrire sur WhatsApp"><span class="whatsapp-float-mark" aria-hidden="true">WA</span><span>Écrire sur WhatsApp</span><b aria-hidden="true">↗</b></a>
 </body>
 </html>
