@@ -1,8 +1,8 @@
-const CACHE_NAME = 'chancellor-auto-v23';
+const CACHE_NAME = 'chancellor-auto-v24';
 const CORE_ASSETS = [
-  './','./index.html','./vehicules.html','./pieces.html','./styles.css','./app.js','./catalogue-demo.js?v=21','./manifest.webmanifest','./en/index.html','./en/vehicles.html','./en/parts.html','./en/app.js','./en/catalogue-demo.js?v=21','./en/manifest.webmanifest',
-  './assets/chancellor-banner-premium.svg','./assets/tucson%202020/whatsapp%20image%202026-11-10%20at%2023.48.12.webp','./assets/chancellor-logo-3d-transparent.png','./assets/chancellor-logo-original.png','./assets/Logo%20automobile%20Chancellor%20mat%20premium.png',
-  './assets/favicon-48.png','./assets/favicon-192.png','./assets/favicon-512.png','./assets/apple-touch-icon.png'
+  './','./index.html','./vehicules.html','./pieces.html','./styles.css?v=24','./app.js?v=24','./catalogue-demo.js?v=22','./manifest.webmanifest','./en/index.html','./en/vehicles.html','./en/parts.html','./en/app.js?v=24','./en/catalogue-demo.js?v=22','./en/manifest.webmanifest',
+  './assets/chancellor-banner-premium.svg','./assets/chancellor-banner-premium.webp','./assets/tucson%202020/whatsapp%20image%202026-11-10%20at%2023.48.12.webp','./assets/chancellor-logo-3d-transparent.png','./assets/chancellor-logo-original.png','./assets/Logo%20automobile%20Chancellor%20mat%20premium.png',
+  './assets/favicon-48.png','./assets/favicon-192.png','./assets/favicon-512.png','./assets/favicon.ico','./assets/apple-touch-icon.png','./robots.txt','./sitemap.xml'
 ];
 
 self.addEventListener('install', event => {

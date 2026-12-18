@@ -122,7 +122,7 @@ function bindVehicleSelector(prefix) {
   });
   model.addEventListener('change', () => {
     const now = new Date().getFullYear();
-    const years = Array.from({length: now - 1997}, (_, i) => String(now - i));
+    const years = Array.from({length: now - 1996}, (_, i) => String(now - i));
     fillSelect(year, model.value ? years : [], 'Any year');
     year.disabled = !model.value;
   });
@@ -230,32 +230,34 @@ function initNavigation() {
   const header = $('.site-header');
   if (!toggle || !nav || !header) return;
 
-  function setOpen(open, returnFocus = false) {
-    nav.hidden = !open;
-    nav.classList.toggle('is-open', open);
-    toggle.classList.toggle('is-open', open);
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  const compactLayout = window.matchMedia('(max-width: 960px)');
+  let menuOpen = false;
+
+  function setOpen(requestedOpen, returnFocus = false) {
+    menuOpen = compactLayout.matches && Boolean(requestedOpen);
+    nav.hidden = compactLayout.matches ? !menuOpen : false;
+    nav.classList.toggle('is-open', menuOpen);
+    toggle.classList.toggle('is-open', menuOpen);
+    toggle.setAttribute('aria-expanded', String(menuOpen));
+    toggle.setAttribute('aria-label', menuOpen ? 'Fermer le menu' : 'Ouvrir le menu');
     if (returnFocus) toggle.focus();
   }
 
   setOpen(false);
-  toggle.addEventListener('click', () => setOpen(nav.hidden));
-
-  // Close after navigating to another page or an in-page section.
+  toggle.addEventListener('click', () => setOpen(!menuOpen));
   $$('a', nav).forEach(link => link.addEventListener('click', () => setOpen(false)));
 
-  // Close on outside interaction and Escape; return focus to the hamburger on Escape.
   document.addEventListener('pointerdown', event => {
-    if (!nav.hidden && !header.contains(event.target)) setOpen(false);
+    if (compactLayout.matches && menuOpen && !header.contains(event.target)) setOpen(false);
   });
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && !nav.hidden) {
-      setOpen(false, true);
-    }
+    if (event.key === 'Escape' && compactLayout.matches && menuOpen) setOpen(false, true);
   });
-}
 
+  const syncLayout = () => setOpen(false);
+  if (typeof compactLayout.addEventListener === 'function') compactLayout.addEventListener('change', syncLayout);
+  else if (typeof compactLayout.addListener === 'function') compactLayout.addListener(syncLayout);
+}
 function initInstallPrompt() {
   const popup = $('#install-popover');
   const closeButton = $('#install-popup-close');
@@ -426,11 +428,9 @@ function initInstallPrompt() {
     notify('Chancellor Automobile is installed on your device.');
   });
 
-  if (!isStandalone() && !wasDismissedRecently()) {
-    window.setTimeout(openPopup, 1400);
-  } else if (navButton) {
-    navButton.hidden = isStandalone();
-  }
+  // Keep installation helpful but non-intrusive. Native browsers can show
+  // the prompt; iOS and unsupported browsers retain manual help in the menu.
+  if (navButton) navButton.hidden = isStandalone();
 }
 
 function initPWA() {
@@ -451,7 +451,7 @@ initPWA();
 
  // Reveal effects are progressive: content remains visible if the observer is unavailable.
 function initRevealEffects() {
-  const targets = $$('.choice-card, .values-grid > div, .vehicle-type, .part-category, .request-step, .request-card, .compatibility-card');
+  const targets = $('.hero-copy, .choice-card, .values-grid > div, .home-rail-card, .service-card, .vehicle-type, .catalog-card, .part-category, .request-step, .request-card, .compatibility-card, .inventory-inner, .international-contact');
   if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {

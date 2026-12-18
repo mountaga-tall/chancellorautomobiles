@@ -39,10 +39,19 @@ Aucun stock, tarif ou véhicule non confirmé n'est publié.
 - Contact email: chancellor.keitaaircargo@gmail.com.
 
 ## Marketing, identité visuelle et SEO (décembre 2026)
-- Les accueils français et anglais utilisent une bannière showroom dédiée : `assets/chancellor-banner-premium.svg`.
+- Les accueils français et anglais utilisent une bannière showroom dédiée : `assets/chancellor-banner-premium.webp`.
 - Le logo officiel actuel `assets/Logo automobile Chancellor mat premium.png` est affiché séparément dans la bannière, avec un traitement visuel volontairement plus doux. Le fond ne contient plus l'ancien logo 3D lumineux.
 - Les versions FR et EN mettent en avant la vente et la recherche de véhicules, les pièces détachées, l'accompagnement international et les contacts WhatsApp.
 - Un accès WhatsApp flottant est disponible sur les pages du site.
 - Les six pages principales possèdent des URL canoniques, des alternates hreflang FR/EN, des métadonnées Open Graph/Twitter et des données structurées JSON-LD.
 - `robots.txt` déclare le sitemap `sitemap.xml`, qui répertorie les six pages principales et leurs correspondances linguistiques.
-- Le cache du service worker est en version `chancellor-auto-v23` et précharge la nouvelle bannière.
+- Le cache du service worker est en version `chancellor-auto-v24` et précharge la nouvelle bannière.
+
+
+## Correctifs et finition qualité (18 décembre 2026)
+- Navigation desktop rétablie ; menu compact accessible sur tablette et mobile jusqu'à 960 px.
+- Formulaire de pièces réparé : les sélecteurs marque / modèle / année correspondent au JavaScript.
+- Logo officiel mat affiché sans recadrage ni assombrissement dans la bannière.
+- Bannière optimisée servie directement en WebP, avec révisions CSS/JavaScript et cache PWA `chancellor-auto-v24`.
+- Fenêtre d'installation non intrusive : affichage automatique uniquement lorsqu'une installation native est proposée ; aide manuelle accessible depuis le menu.
+- Contrôles automatiques des liens locaux, ancres, identifiants HTML, manifestes et sitemap via GitHub Actions.
