@@ -7,13 +7,26 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("chancellor-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
-<meta name="description" content="Chancellor Automobile: international vehicle sales, auto parts, freight, vehicle shipping and import-export services.">
-<meta name="robots" content="index,follow">
+<meta name="description" content="Chancellor Automobile supports your automotive projects with vehicle sourcing and sales, auto parts, international shipping, customs documentation and import-export coordination.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Chancellor Automobile | Vehicle Sales, Auto Parts & International Logistics">
-<meta property="og:description" content="Vehicle sales, auto parts, international transport, vehicle shipping and import-export solutions.">
-<meta property="og:image" content="../assets/chancellor-banner.png">
-<title>Chancellor Automobile | Vehicle Sales, Auto Parts & International Logistics</title>
+<meta property="og:site_name" content="Chancellor Automobile">
+<meta property="og:url" content="https://chancellorauto.ci/en/">
+<meta property="og:title" content="Chancellor Automobile | Vehicle Sales, Auto Parts &amp; Logistics">
+<meta property="og:description" content="Chancellor Automobile supports your automotive projects with vehicle sourcing and sales, auto parts, international shipping, customs documentation and import-export coordination.">
+<meta property="og:image" content="https://chancellorauto.ci/assets/chancellor-banner-premium.svg">
+<meta property="og:image:alt" content="Chancellor Automobile — premium automotive showroom">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_CI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chancellor Automobile | Vehicle Sales, Auto Parts &amp; Logistics">
+<meta name="twitter:description" content="Chancellor Automobile supports your automotive projects with vehicle sourcing and sales, auto parts, international shipping, customs documentation and import-export coordination.">
+<meta name="twitter:image" content="https://chancellorauto.ci/assets/chancellor-banner-premium.svg">
+<link rel="canonical" href="https://chancellorauto.ci/en/">
+<link rel="alternate" hreflang="fr" href="https://chancellorauto.ci/">
+<link rel="alternate" hreflang="en" href="https://chancellorauto.ci/en/">
+<link rel="alternate" hreflang="x-default" href="https://chancellorauto.ci/">
+<title>Chancellor Automobile | Vehicle Sales, Auto Parts &amp; Logistics</title>
 <link rel="icon" href="../assets/favicon-48.png" sizes="any">
 <link rel="icon" href="../assets/favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="../assets/favicon-192.png" type="image/png" sizes="192x192">
@@ -25,6 +38,7 @@
 <link rel="stylesheet" href="../styles.css">
 <script src="./catalogue-demo.js?v=21" defer></script>
 <script src="./app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AutomotiveBusiness","@id":"https://chancellorauto.ci/#business","name":"Chancellor Automobile","url":"https://chancellorauto.ci/","logo":"https://chancellorauto.ci/assets/Logo%20automobile%20Chancellor%20mat%20premium.png","image":"https://chancellorauto.ci/assets/chancellor-banner-premium.svg","telephone":"+2250757608293","email":"chancellor.keitaaircargo@gmail.com","description":"Vehicle sourcing and sales, automotive parts sourcing, fitment checks and international logistics support.","areaServed":[{"@type":"Country","name":"Côte d'Ivoire"},{"@type":"Country","name":"United Arab Emirates"}],"availableLanguage":["French","English"],"sameAs":["https://www.facebook.com/ChancellorAutomobile"],"knowsAbout":["Vehicle sourcing and sales","Automotive spare parts","Vehicle compatibility checks","International vehicle shipping","Import and export coordination"]},{"@type":"WebSite","@id":"https://chancellorauto.ci/#website","url":"https://chancellorauto.ci/","name":"Chancellor Automobile","inLanguage":["fr","en"]},{"@type":"WebPage","@id":"https://chancellorauto.ci/en/#webpage","url":"https://chancellorauto.ci/en/","name":"Chancellor Automobile | Vehicle Sales, Auto Parts & Logistics","description":"Chancellor Automobile supports your automotive projects with vehicle sourcing and sales, auto parts, international shipping, customs documentation and import-export coordination.","inLanguage":"en","isPartOf":{"@id":"https://chancellorauto.ci/#website"}}]}</script>
 </head>
 <body data-page="home">
 <div class="site-loader" id="site-loader" role="status" aria-live="polite">
@@ -43,16 +57,33 @@
 <a href="./index.html" aria-current="page">Home</a>
 <a href="./vehicles.html" >Vehicle sales</a>
 <a href="./parts.html" >Auto parts</a>
+<a href="./index.html#international">International services</a>
 <a href="#contact">Contact</a>
 <button class="install-button" id="install-app" type="button" hidden><span>↓</span> Install the app</button>
 </nav>
 </header>
 <main id="top">
-<section class="home-hero container">
-<div class="hero-banner"><img src="../assets/chancellor-banner.png" alt="Chancellor Automobile — vehicle sales, auto parts, servicing and repair" width="2048" height="768" fetchpriority="high"></div>
-<div class="home-intro"><div><span class="eyebrow">THE AUTOMOTIVE WORLD, WITH CONFIDENCE</span><h1>Two dedicated spaces.<br><em>One shared standard.</em></h1><p>Explore dedicated spaces for your next vehicle and the right parts for your car. Choose the journey that suits you.</p></div></div>
+<section class="home-hero home-hero-premium container" aria-labelledby="home-title">
+  <div class="hero-banner hero-banner-marketing">
+    <img class="hero-banner-background" src="../assets/chancellor-banner-premium.svg" alt="" width="2048" height="768" fetchpriority="high" decoding="async">
+    <div class="hero-banner-shade" aria-hidden="true"></div>
+    <div class="hero-banner-content">
+      <div class="hero-brand-plate"><img src="../assets/Logo%20automobile%20Chancellor%20mat%20premium.png" alt="Official Chancellor Automobile logo" width="640" height="640" decoding="async"></div>
+      <div class="hero-copy">
+        <span class="hero-kicker">VEHICLES · AUTO PARTS · INTERNATIONAL LOGISTICS</span>
+        <h1 id="home-title">Your automotive project.<br><em>Starts with the right partner.</em></h1>
+        <p>Vehicle sourcing and sales, auto parts, and international logistics support. Tell us what you need — our team will help you move forward with clear information and direct contact.</p>
+        <div class="hero-actions">
+          <a class="action-button orange" href="./vehicles.html">Explore vehicles <span aria-hidden="true">↗</span></a>
+          <a class="action-button outline" href="./parts.html">Find an auto part <span aria-hidden="true">↗</span></a>
+          <a class="hero-whatsapp-link" href="https://wa.me/2250757608293?text=Hello%20Chancellor%20Automobile%2C%20I%20would%20like%20support%20with%20my%20automotive%20project." target="_blank" rel="noopener noreferrer">Talk to our team <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-assurances"><span>✓ Personalised search</span><span>✓ Fitment guidance</span><span>✓ Direct WhatsApp contact</span></div>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="home-featured-vehicles" id="featured-vehicles"><div class="container"><div class="showcase-heading"><div><span class="eyebrow">CHANCELLOR SELECTION</span><h2>Featured <em>vehicles.</em></h2><p>Explore the vehicles currently offered. View photos and specifications, then contact our team to confirm availability.</p></div><span class="demo-tag" id="home-vehicle-count">3 VEHICLES</span></div><div class="home-featured-grid" id="home-featured-vehicle-grid" aria-live="polite"></div><div class="home-featured-footer"><p>Indicative prices exclude shipping. Availability and terms must be confirmed with our team.</p><a class="action-button orange" href="./vehicles.html">View all vehicles ↗</a></div></div></section>
+<section class="home-featured-vehicles" id="featured-vehicles"><div class="container"><div class="showcase-heading"><div><span class="eyebrow">CHANCELLOR SELECTION</span><h2>Featured <em>vehicles.</em></h2><p>Explore the vehicles currently offered. View photos and specifications, then contact our team to confirm availability.</p></div><span class="demo-tag" id="home-vehicle-count">3 VEHICLES</span></div><div class="home-featured-grid" id="home-featured-vehicle-grid" aria-live="polite"></div><div class="home-featured-footer"><p>Indicative prices exclude shipping and any applicable import costs. Availability and terms must be confirmed with our team.</p><a class="action-button orange" href="./vehicles.html">View all vehicles ↗</a></div></div></section>
 <section class="choice-section">
 <div class="container"><div class="section-heading"><span class="eyebrow">CHOOSE YOUR SPACE</span><h2>Your search starts <em>here.</em></h2></div>
 <div class="choice-grid">
@@ -112,5 +143,6 @@
   <p class="install-popover-foot">Free · Direct access from your home screen</p>
 </aside>
 <div class="site-toast" id="site-toast" role="status" aria-live="polite"></div>
+<a class="whatsapp-float" href="https://wa.me/2250757608293?text=Hello%20Chancellor%20Automobile%2C%20I%20would%20like%20more%20information%20about%20your%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><span class="whatsapp-float-mark" aria-hidden="true">WA</span><span>Chat on WhatsApp</span><b aria-hidden="true">↗</b></a>
 </body>
 </html>
