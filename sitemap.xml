@@ -27,18 +27,24 @@
   <url>
     <loc>https://chancellorauto.ci/en/</loc>
     <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chancellorauto.ci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chancellorauto.ci/en/"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://chancellorauto.ci/en/vehicles.html</loc>
     <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chancellorauto.ci/vehicules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chancellorauto.ci/en/vehicles.html"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://chancellorauto.ci/en/parts.html</loc>
     <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chancellorauto.ci/pieces.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chancellorauto.ci/en/parts.html"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
